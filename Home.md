@@ -1,8 +1,6 @@
 Welcome to the AdventOfCode2024 wiki!
 
-## Useful Links
+- [House Rules](House-Rules)
+- [Using GitHub Codespaces](Using-GitHub-Codespaces)
+- [Useful Links](Useful-Links)
 
-- GitHub:
-  - Codespaces:
-    - Home: https://github.com/codespaces
-    - Features: https://containers.dev/features
