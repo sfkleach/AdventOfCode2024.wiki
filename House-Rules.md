@@ -4,7 +4,8 @@ are not intended to be best practice! The general idea is that we start the
 programs as simple scripts. If they get more complicate we can add arguments
 or pypi packages.
 
-1. Use branches with names like 'steve/day01_part1_{blahblah}'
+1. `main` is for our shared solution. Branches `steve` and `chris` for our individual work.
+   - Feature branches should have names like `steve/etcetc`
 2. Python - unless there's a good excuse.
    - At least version 3.10 please. Ideally version 3.12.
    - No cheating with specialised PyPI packages; simple packages are fine though.
