@@ -158,11 +158,3 @@ if __name__ == "__main__":
     part2( srcfile='input.txt' )
 ```
 
-## Unit Tests
-
-One of the ways you are quite likely to want to expand the complexity of a very basic script is by adding unit tests.The `pytest` package is installed globally, so you do not need to create a poetry package to install it as a dev dependency. The `pytest` tool will look for any files that have a name matching `*_test.py` or `test_*.py`. Keep it simple and lightweight because AoC is all about speed.
-
-## Add Extra Command-Line Options
-
-## Add PyPI Packages
-
